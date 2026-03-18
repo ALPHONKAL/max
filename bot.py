@@ -2,9 +2,9 @@ import requests
 from pyrogram import Client, filters
 from pyrogram.enums import ParseMode
 
-API_ID = 12345678
-API_HASH = ""
-BOT_TOKEN = "YOUR_BOT_TOKEN"
+API_ID = 28874393
+API_HASH = "b75001191909efeabb3355ebb78323b7"
+BOT_TOKEN = "2143562935:AAF96SiBaBFC6peCISBf2h5_FUwmDAgqb50"
 TMDB_API_KEY = "520cf9142629dde02d14dc20cb738091"
 
 app = Client(
